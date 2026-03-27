@@ -1,0 +1,208 @@
+/* ── Riepilogo dati step 1 ───────────────────────── */
+.rtan-recap {
+  background: rgba(27, 58, 92, 0.13);
+  border: 1px solid rgba(27, 79, 114, 0.33);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+}
+
+.rtan-recap-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.rtan-recap-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 100px;
+}
+
+.rtan-recap-label {
+  color: #8A9BB0;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.rtan-recap-val {
+  color: #C9A84C;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ── Card metrica ────────────────────────────────── */
+.rtan-metric-card {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 8px;
+}
+
+.rtan-metric-label {
+  color: #8A9BB0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+
+.rtan-metric-value {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.rtan-metric-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* ── Scomposizione TAN ───────────────────────────── */
+.rtan-breakdown {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+}
+
+.rtan-breakdown-title {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.rtan-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(27, 79, 114, 0.2);
+}
+
+.rtan-row:last-child {
+  border-bottom: none;
+}
+
+.rtan-row-label {
+  font-size: 13px;
+}
+
+.rtan-row-value {
+  font-size: 14px;
+}
+
+.rtan-breakdown-divider {
+  border-top: 1px solid rgba(27, 79, 114, 0.5);
+  margin: 6px 0;
+}
+
+/* ── Messaggio personalizzato ────────────────────── */
+.rtan-message {
+  background: rgba(201, 168, 76, 0.08);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* ── Confronto mercato ───────────────────────────── */
+.rtan-confronto {
+  margin-bottom: 8px;
+}
+
+.rtan-confronto-title {
+  color: #8A9BB0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 10px;
+}
+
+.rtan-confronto-box {
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+}
+
+.rtan-confronto-box.mercato {
+  background: rgba(192, 57, 43, 0.1);
+  border: 1px solid rgba(192, 57, 43, 0.3);
+}
+
+.rtan-confronto-box.quixi {
+  background: rgba(26, 122, 74, 0.1);
+  border: 1px solid rgba(26, 122, 74, 0.4);
+}
+
+.rtan-confronto-label {
+  font-size: 11px;
+  color: #8A9BB0;
+  margin-bottom: 4px;
+}
+
+.rtan-confronto-val-red {
+  font-size: 22px;
+  font-weight: 800;
+  color: #C0392B;
+  margin-bottom: 4px;
+}
+
+.rtan-confronto-val-green {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.rtan-confronto-sub {
+  font-size: 11px;
+  color: #8A9BB0;
+}
+
+/* ── Bottone back ────────────────────────────────── */
+.fmp-cta-back {
+  width: 100%;
+  height: 50px;
+  background: transparent;
+  border: 1.5px solid #1B3A5C;
+  border-radius: 10px;
+  color: #8A9BB0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.fmp-cta-back:hover {
+  border-color: #C9A84C;
+  color: #C9A84C;
+}
+
+/* ── Riga confronto mercato ──────────────────────── */
+.rtan-confronto-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(27, 79, 114, 0.2);
+}
+
+.rtan-confronto-row:last-of-type {
+  border-bottom: none;
+}
+
+.rtan-confronto-voce {
+  color: #8A9BB0;
+  font-size: 12px;
+}

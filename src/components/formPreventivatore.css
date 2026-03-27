@@ -1,0 +1,371 @@
+/* ── Layout ─────────────────────────────────────── */
+.fmp-root {
+  background: #0D1B2A;
+  min-height: 100vh;
+}
+
+.fmp-header {
+  background: linear-gradient(135deg, #0D1B2A, #1B3A5C);
+  border-bottom: 3px solid #C9A84C;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fmp-logo {
+  width: 40px;
+  height: 40px;
+  background: #C9A84C;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 900;
+  color: #0D1B2A;
+  flex-shrink: 0;
+}
+
+.fmp-header-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.fmp-header-sub {
+  color: #C9A84C;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.fmp-main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 16px;
+}
+
+/* ── Step bar ────────────────────────────────────── */
+.fmp-steps {
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(27, 58, 92, 0.27);
+  margin-bottom: 24px;
+}
+
+.fmp-step {
+  flex: 1;
+  padding: 10px 6px;
+  text-align: center;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.fmp-step:not(:last-child) {
+  border-right: 1px solid rgba(27, 58, 92, 0.27);
+}
+
+.fmp-step.active {
+  background: rgba(201, 168, 76, 0.08);
+  border-bottom: 3px solid #C9A84C;
+}
+
+.fmp-step-num {
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1B3A5C;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 800;
+  color: #8A9BB0;
+  margin-bottom: 3px;
+}
+
+.fmp-step.active .fmp-step-num {
+  background: #C9A84C;
+  color: #0D1B2A;
+}
+
+.fmp-step-label {
+  font-size: 9px;
+  color: #8A9BB0;
+}
+
+.fmp-step.active .fmp-step-label {
+  color: #C9A84C;
+}
+
+/* ── Card ────────────────────────────────────────── */
+.fmp-card {
+  background: rgba(27, 58, 92, 0.13);
+  border: 1px solid rgba(27, 79, 114, 0.33);
+  border-radius: 14px;
+  padding: 24px 22px;
+  margin-bottom: 16px;
+}
+
+.fmp-card-title {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.fmp-card-sub {
+  color: #8A9BB0;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+/* ── Field ───────────────────────────────────────── */
+.fmp-fields-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.fmp-field-label {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.fmp-field-hint {
+  color: #8A9BB0;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+/* ── TFR meter ───────────────────────────────────── */
+.fmp-tfr-track {
+  background: #0D1B2A;
+  border-radius: 6px;
+  height: 7px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.fmp-tfr-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+.fmp-tfr-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.fmp-tfr-pct {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.fmp-tfr-label {
+  font-size: 10px;
+  color: #8A9BB0;
+}
+
+/* ── Durata buttons ──────────────────────────────── */
+.fmp-dur-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.fmp-dur-btn {
+  background: #0D1B2A;
+  border: 1.5px solid #1B3A5C;
+  border-radius: 8px;
+  padding: 10px 6px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.fmp-dur-btn:hover {
+  border-color: rgba(201, 168, 76, 0.5);
+}
+
+.fmp-dur-btn.selected {
+  background: rgba(201, 168, 76, 0.09);
+  border-color: #C9A84C;
+}
+
+.fmp-dur-val {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.fmp-dur-btn.selected .fmp-dur-val {
+  color: #C9A84C;
+}
+
+.fmp-dur-label {
+  font-size: 10px;
+  color: #8A9BB0;
+  margin-top: 1px;
+}
+
+/* ── Categoria buttons ───────────────────────────── */
+.fmp-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.fmp-cat-btn {
+  background: #0D1B2A;
+  border: 1.5px solid #1B3A5C;
+  border-radius: 10px;
+  padding: 14px 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.fmp-cat-btn:hover {
+  border-color: rgba(201, 168, 76, 0.5);
+}
+
+.fmp-cat-btn.selected {
+  background: rgba(201, 168, 76, 0.09);
+  border-color: #C9A84C;
+}
+
+.fmp-cat-icon {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.fmp-cat-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.fmp-cat-btn.selected .fmp-cat-name {
+  color: #C9A84C;
+}
+
+.fmp-cat-sub {
+  font-size: 10px;
+  color: #8A9BB0;
+  margin-top: 2px;
+}
+
+/* ── Montante preview ────────────────────────────── */
+.fmp-montante {
+  background: linear-gradient(135deg, rgba(27,58,92,0.2), rgba(201,168,76,0.07));
+  border: 1px solid rgba(201, 168, 76, 0.27);
+  border-radius: 10px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.fmp-montante-label {
+  color: #8A9BB0;
+  font-size: 11px;
+}
+
+.fmp-montante-val {
+  color: #C9A84C;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.fmp-montante-formula {
+  color: #8A9BB0;
+  font-size: 10px;
+  margin-top: 1px;
+}
+
+.fmp-montante-pct {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* ── CTA ─────────────────────────────────────────── */
+.fmp-cta {
+  width: 100%;
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  transition: all 0.2s;
+}
+
+.fmp-cta.enabled {
+  background: linear-gradient(135deg, #C9A84C, #E8C96A);
+  color: #0D1B2A;
+  cursor: pointer;
+}
+
+.fmp-cta.enabled:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(201, 168, 76, 0.3);
+}
+
+.fmp-cta.disabled {
+  background: #1B4F72;
+  color: #8A9BB0;
+  cursor: not-allowed;
+}
+
+.fmp-missing {
+  text-align: center;
+  color: #8A9BB0;
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+
+/* ── Preview anni pensione ───────────────────────── */
+.fmp-pensione-preview {
+  margin-top: 8px;
+  padding: 10px 14px;
+  background: rgba(27, 58, 92, 0.3);
+  border: 1px solid rgba(27, 79, 114, 0.4);
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* ── Info pensionato ─────────────────────────────── */
+.fmp-pensionato-info {
+  display: flex;
+  align-items: center;
+  background: rgba(201, 168, 76, 0.06);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+}
+
+/* ── Responsive ──────────────────────────────────── */
+@media (max-width: 600px) {
+  .fmp-fields-grid {
+    grid-template-columns: 1fr;
+  }
+  .fmp-dur-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .fmp-cat-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

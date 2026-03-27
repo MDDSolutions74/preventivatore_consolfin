@@ -1,0 +1,160 @@
+/* ── Metric card ─────────────────────────────────── */
+.rcess-metric-card {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+}
+
+.rcess-metric-label {
+  color: #8A9BB0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 6px;
+}
+
+.rcess-metric-value {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.rcess-metric-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+}
+
+/* ── Flusso di cassa ─────────────────────────────── */
+.rcess-flusso {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.rcess-flusso-title {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.rcess-flusso-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(27, 79, 114, 0.25);
+}
+
+.rcess-flusso-row:last-child {
+  border-bottom: none;
+  padding-top: 12px;
+  margin-top: 4px;
+  border-top: 2px solid rgba(27, 79, 114, 0.5);
+}
+
+.rcess-flusso-label {
+  color: #8A9BB0;
+  font-size: 13px;
+}
+
+.rcess-flusso-val {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ── Slider commissione ──────────────────────────── */
+.rcess-slider-wrap {
+  padding: 0 4px;
+}
+
+.rcess-slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rcess-slider-label {
+  color: #8A9BB0;
+  font-size: 12px;
+}
+
+.rcess-slider-val {
+  color: #C9A84C;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ── Box risultato commissione ───────────────────── */
+.rcess-result-box {
+  background: rgba(27, 58, 92, 0.2);
+  border: 1px solid rgba(27, 79, 114, 0.4);
+  border-radius: 10px;
+  padding: 14px 16px;
+  height: 100%;
+}
+
+.rcess-result-label {
+  color: #8A9BB0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 6px;
+}
+
+.rcess-result-val {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.rcess-result-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+}
+
+/* ── Slider percentuale cessione ─────────────────── */
+.rcess-slider-box {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 4px;
+}
+
+.rcess-slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.rcess-slider-title {
+  color: #C9A84C;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.rcess-slider-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+.rcess-slider-msg {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}

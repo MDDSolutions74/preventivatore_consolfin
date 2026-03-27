@@ -1,0 +1,132 @@
+/* ── Banner riepilogo ────────────────────────────── */
+.rric-banner {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(27,58,92,0.3), rgba(201,168,76,0.08));
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+
+/* ── Riga riepilogo ──────────────────────────────── */
+.rric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(27, 79, 114, 0.2);
+}
+
+.rric-row:last-child {
+  border-bottom: none;
+}
+
+.rric-row-label {
+  font-size: 13px;
+}
+
+.rric-row-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.rric-row-val {
+  font-size: 14px;
+  text-align: right;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+/* ── Card confronto ──────────────────────────────── */
+.rric-cfr-card {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.rric-cfr-label {
+  color: #8A9BB0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 10px;
+}
+
+.rric-cfr-cols {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rric-cfr-col {
+  flex: 1;
+  text-align: center;
+}
+
+.rric-cfr-col-title {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 4px;
+}
+
+.rric-cfr-col-title.red   { color: #C0392B; }
+.rric-cfr-col-title.green { color: #1A7A4A; }
+
+.rric-cfr-col-val {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.rric-cfr-col-val.red { color: #C0392B; }
+
+.rric-cfr-sep {
+  color: #8A9BB0;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.rric-cfr-saving {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(27, 79, 114, 0.3);
+  color: #1A7A4A;
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Badge vantaggio ─────────────────────────────── */
+.rric-vantaggio-badge {
+  background: rgba(26, 122, 74, 0.1);
+  border: 1px solid rgba(26, 122, 74, 0.4);
+  border-radius: 10px;
+  padding: 10px 16px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ── Box risparmi ────────────────────────────────── */
+.rric-savings-box {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-top: 12px;
+}
+
+.rric-savings-title {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}

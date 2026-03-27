@@ -1,0 +1,135 @@
+/* ── Metric card ─────────────────────────────────── */
+.rcpi-metric-card {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 8px;
+}
+
+.rcpi-metric-label {
+  color: #8A9BB0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 6px;
+}
+
+.rcpi-metric-value {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.rcpi-metric-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+}
+
+/* ── Composizione montante ───────────────────────── */
+.rcpi-composition {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.rcpi-comp-title {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.rcpi-comp-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.rcpi-comp-label {
+  color: #8A9BB0;
+  font-size: 12px;
+  width: 130px;
+  flex-shrink: 0;
+}
+
+.rcpi-comp-bar-wrap {
+  flex: 1;
+}
+
+.rcpi-comp-val {
+  font-size: 13px;
+  font-weight: 700;
+  width: 36px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* ── Confronto mercato ───────────────────────────── */
+.rcpi-cfr-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.rcpi-saving-badge {
+  background: rgba(26, 122, 74, 0.1);
+  border: 1px solid rgba(26, 122, 74, 0.4);
+  border-radius: 10px;
+  padding: 10px 16px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.rcpi-cfr-row {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(27, 79, 114, 0.3);
+}
+
+.rcpi-cfr-row:last-child {
+  border-bottom: none;
+}
+
+.rcpi-cfr-label {
+  color: #8A9BB0;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.rcpi-cfr-vals {
+  display: flex;
+  gap: 10px;
+}
+
+.rcpi-cfr-box {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.rcpi-cfr-box.red {
+  background: rgba(192, 57, 43, 0.1);
+  border: 1px solid rgba(192, 57, 43, 0.3);
+  color: #C0392B;
+}
+
+.rcpi-cfr-box.green {
+  background: rgba(26, 122, 74, 0.1);
+  border: 1px solid rgba(26, 122, 74, 0.4);
+  color: #1A7A4A;
+}
+
+.rcpi-cfr-saving {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 6px;
+}

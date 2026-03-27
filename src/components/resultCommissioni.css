@@ -1,0 +1,223 @@
+/* ── Select commissione ──────────────────────────── */
+.rcomm-select-wrap {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.rcomm-select-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.rcomm-select-title {
+  color: #C9A84C;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.rcomm-select-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+/* ── Barra visiva commissione ────────────────────── */
+.rcomm-bar-wrap {
+  height: 8px;
+  background: rgba(27, 79, 114, 0.4);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.rcomm-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.rcomm-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+/* ── Alert stato TAEG ────────────────────────────── */
+.rcomm-alert {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.rcomm-alert.green {
+  background: rgba(26, 122, 74, 0.08);
+  border: 1px solid rgba(26, 122, 74, 0.3);
+  color: #1A7A4A;
+}
+
+.rcomm-alert.red {
+  background: rgba(192, 57, 43, 0.08);
+  border: 1px solid rgba(192, 57, 43, 0.3);
+  color: #C0392B;
+}
+
+/* ── Metric card ─────────────────────────────────── */
+.rcomm-metric-card {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+}
+
+.rcomm-metric-label {
+  color: #8A9BB0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 6px;
+}
+
+.rcomm-metric-value {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.rcomm-metric-sub {
+  color: #8A9BB0;
+  font-size: 11px;
+}
+
+/* ── Titolo risultati ────────────────────────────── */
+.rcomm-results-title {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+/* ── Split commissioni ───────────────────────────── */
+.rcomm-split-box {
+  background: #0D1B2A;
+  border: 1px solid rgba(27, 79, 114, 0.5);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+}
+
+.rcomm-split-title {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.rcomm-split-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(27, 79, 114, 0.2);
+}
+
+.rcomm-split-row:last-of-type {
+  border-bottom: none;
+}
+
+.rcomm-split-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rcomm-split-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.rcomm-split-label {
+  color: #8A9BB0;
+  font-size: 13px;
+}
+
+.rcomm-split-right {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.rcomm-split-pct {
+  font-size: 12px;
+  font-weight: 700;
+  width: 36px;
+  text-align: right;
+}
+
+.rcomm-split-euro {
+  font-size: 15px;
+  font-weight: 800;
+  width: 100px;
+  text-align: right;
+}
+
+/* Barra split visiva */
+.rcomm-split-bar {
+  display: flex;
+  height: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.rcomm-split-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid rgba(27, 79, 114, 0.3);
+  font-size: 14px;
+}
+
+/* ── Box TAEG riepilogo ──────────────────────────── */
+.rcomm-taeg-box {
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.rcomm-taeg-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(27, 79, 114, 0.2);
+}
+
+.rcomm-taeg-row:last-of-type {
+  border-bottom: none;
+}
+
+.rcomm-taeg-status {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(27, 79, 114, 0.2);
+}
